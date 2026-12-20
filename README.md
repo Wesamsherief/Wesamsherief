@@ -22,9 +22,13 @@
 
 ### Let's Connect
 
-Feel free to reach out if you'd like to collaborate on or chat about:
-- **TaskFlow / BookingHub** — Dashboards, scheduling apps & SaaS tools (Django/Flask + React)
-- **PingWatch / SheetBridge** — REST APIs, data pipelines & PostgreSQL-backed web apps
+### $\color{#d946ef}{\textsf{Open to collaborating on full-stack projects like:}}$
+
+![TaskFlow & BookingHub](https://img.shields.io/badge/TaskFlow_/_BookingHub-0f0720?style=flat-square&logo=react&logoColor=d946ef&labelColor=0f0720) Dashboards, scheduling apps & SaaS tools (Django/Flask + React)
+
+![PingWatch & SheetBridge](https://img.shields.io/badge/PingWatch_/_SheetBridge-0f0720?style=flat-square&logo=postgresql&logoColor=d946ef&labelColor=0f0720) REST APIs, data pipelines & PostgreSQL-backed web apps
+
+![LocalCart & SkillSwap](https://img.shields.io/badge/LocalCart_/_SkillSwap-0f0720?style=flat-square&logo=python&logoColor=d946ef&labelColor=0f0720) Marketplaces, user auth & end-to-end product builds
 - 🛒 **LocalCart / SkillSwap** — Marketplaces, user auth & end-to-end product builds
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-9333ea?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/)
