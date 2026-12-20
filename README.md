@@ -16,3 +16,6 @@
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/docker/docker-original.svg" width="40" height="40" alt="Docker"/>
   <img src="https://cdn.simpleicons.org/leetcode/FFA116" width="40" height="40" alt="LeetCode"/>
 </p>
+
+![GitHub Stats](https://github-readme-stats.vercel.app/api?username=Wesamsherief&show_icons=true&hide_border=true)
+![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=Wesamsherief&layout=compact&hide_border=true)
