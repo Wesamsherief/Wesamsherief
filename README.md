@@ -19,3 +19,11 @@
 
 ![GitHub Stats](https://github-readme-stats.vercel.app/api?username=Wesamsherief&show_icons=true&hide_border=true)
 ![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=Wesamsherief&layout=compact&hide_border=true)
+
+[![Mama's Bakery](https://github-readme-stats.vercel.app/api/pin/?username=Wesamsherief&repo=Mama-s-Bakery&hide_border=true)](https://github.com/Wesamsherief/Mama-s-Bakery)
+
+<details>
+  <summary><strong>Full Stack (Click to expand)</strong></summary>
+  <br>
+  Focused on building clean web apps.
+</details>
