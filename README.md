@@ -20,4 +20,3 @@
 ![GitHub Stats](https://github-readme-stats.vercel.app/api?username=Wesamsherief&show_icons=true&hide_border=false&bg_color=0f0720&border_color=9333ea&title_color=d946ef&icon_color=c026d3&text_color=e9d5ff)
 ![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=Wesamsherief&layout=compact&hide_border=false&bg_color=0f0720&border_color=9333ea&title_color=d946ef&text_color=e9d5ff)
 
-[![Google-search-like](https://github-readme-stats.vercel.app/api/pin/?username=Wesamsherief&repo=Mama-s-Bakery&hide_border=false&bg_color=0f0720&border_color=9333ea&title_color=d946ef&icon_color=c026d3&text_color=e9d5ff)](https://github.com/Wesamsherief/Mama-s-Bakery)
