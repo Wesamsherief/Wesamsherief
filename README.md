@@ -29,7 +29,6 @@
 ![PingWatch & SheetBridge](https://img.shields.io/badge/PingWatch_/_SheetBridge-0f0720?style=flat-square&logo=postgresql&logoColor=d946ef&labelColor=0f0720) REST APIs, data pipelines & PostgreSQL-backed web apps
 
 ![LocalCart & SkillSwap](https://img.shields.io/badge/LocalCart_/_SkillSwap-0f0720?style=flat-square&logo=python&logoColor=d946ef&labelColor=0f0720) Marketplaces, user auth & end-to-end product builds
-- 🛒 **LocalCart / SkillSwap** — Marketplaces, user auth & end-to-end product builds
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-9333ea?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/)
 [![Email](https://img.shields.io/badge/Email-9333ea?style=flat-square&logo=gmail&logoColor=white)](mailto:wesam.sherief98@aol.com)
