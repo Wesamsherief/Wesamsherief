@@ -17,13 +17,7 @@
   <img src="https://cdn.simpleicons.org/leetcode/FFA116" width="40" height="40" alt="LeetCode"/>
 </p>
 
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=Wesamsherief&show_icons=true&hide_border=true)
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=Wesamsherief&layout=compact&hide_border=true)
+![GitHub Stats](https://github-readme-stats.vercel.app/api?username=Wesamsherief&show_icons=true&hide_border=false&bg_color=0f0720&border_color=9333ea&title_color=d946ef&icon_color=c026d3&text_color=e9d5ff)
+![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=Wesamsherief&layout=compact&hide_border=false&bg_color=0f0720&border_color=9333ea&title_color=d946ef&text_color=e9d5ff)
 
-[![Mama's Bakery](https://github-readme-stats.vercel.app/api/pin/?username=Wesamsherief&repo=Mama-s-Bakery&hide_border=true)](https://github.com/Wesamsherief/Mama-s-Bakery)
-
-<details>
-  <summary><strong>Full Stack (Click to expand)</strong></summary>
-  <br>
-  Focused on building clean web apps.
-</details>
+[![Google-search-like](https://github-readme-stats.vercel.app/api/pin/?username=Wesamsherief&repo=Mama-s-Bakery&hide_border=false&bg_color=0f0720&border_color=9333ea&title_color=d946ef&icon_color=c026d3&text_color=e9d5ff)](https://github.com/Wesamsherief/Mama-s-Bakery)
