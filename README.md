@@ -30,7 +30,8 @@
 
 ![LocalCart & SkillSwap](https://img.shields.io/badge/LocalCart_/_SkillSwap-0f0720?style=flat-square&logo=python&logoColor=d946ef&labelColor=0f0720) Marketplaces, user auth & end-to-end product builds
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-9333ea?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-9333ea?style=flat-square&logo=linkedin&logoColor=white)](www.linkedin.com/in/wesam-sherief-231117199
+)
 [![Email](https://img.shields.io/badge/Email-9333ea?style=flat-square&logo=gmail&logoColor=white)](mailto:wesam.sherief98@aol.com)
 
 
